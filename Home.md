@@ -1,6 +1,6 @@
 Welcome to the awesome-truebit wiki!
 
-If you're exploring a project with TrueBit, copy this template and fill in a short description and your discord username to find collaborators. You'll need a GitHub login to edit this page.
+If you're exploring a project with TrueBit, copy this template and fill in the short description and add your discord username to find collaborators. You'll need a GitHub login to edit this page.
 
 # Project name 
 
