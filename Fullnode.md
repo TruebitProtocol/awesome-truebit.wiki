@@ -1,13 +1,12 @@
 By Lululute
 
-1. [Introduction]((#introduction))
-2. [Disclaimer]((#disclaimer))
-3. [Picking Parts]((#picking-parts))
-4. [Assembly]((#assembly))
-5. [Configuring Ubuntu]((#configuring-ubuntu))
-6. [Syncing Geth]((#syncing-geth))
-7. [Docker and Truebit OS]((#docker-and-truebit-os))
-
+1. [Introduction](#introduction)
+2. [Disclaimer](#disclaimer)
+3. [Picking Parts](#picking-parts)
+4. [Assembly](#assembly)
+5. [Configuring Ubuntu](#configuring-ubuntu)
+6. [Syncing Geth](#syncing-geth)
+7. [Docker and Truebit OS](#docker-and-truebit-os)
 
 # Introduction
 
@@ -16,6 +15,8 @@ When I tried verifying, I noticed I was getting a lot of timeout errors that pre
 There could be all sorts of reasons for why this happens.  One possibility is the latency of the light client.  By default, the Truebit container connects to mainnet with a light client of Geth.  Light nodes receive and send transactions by way of a full node intermediary.  Given the traffic on mainnet, it’s possible that verifiers’ challenges occasionally just aren’t being transferred in time.
 
 I don’t know yet if this is the reason why verifiers sometimes get dropped.  On this page I’ll be tracking my own performance as a full node verifier and the number of dropped tasks I get, which will hopefully give a better sense of whether a full node is necessary for solvers/verifiers.  I encourage you to share your experiences with light and full nodes running Truebit, so we can all help create better node infrastructure.
+
+UPDATE: While I've encountered other errors during operation (which I will try to document in a separate post), I can report that after setting up the full node, as long as gas is appropriately high, I have yet to "time out" of a task due to lagging transactions.
 
 If you’d like to know how I set up my own full node, read on:
 
